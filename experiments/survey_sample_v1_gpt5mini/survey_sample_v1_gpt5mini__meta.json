@@ -1,0 +1,24 @@
+{
+  "exp_name": "survey_sample_v1_gpt5mini",
+  "prompt_version": "v2",
+  "dataset": "survey_sample",
+  "model": "gpt-5-mini",
+  "n_records": 4000,
+  "n_tasks": 4000,
+  "master_tasks_file": "/Users/Dimitris/Desktop/Dwarfs_Zooniverse/experiments/survey_sample_v1_gpt5mini/survey_sample_v1_gpt5mini__tasks.jsonl",
+  "task_part_files": [
+    "/Users/Dimitris/Desktop/Dwarfs_Zooniverse/experiments/survey_sample_v1_gpt5mini/survey_sample_v1_gpt5mini__tasks.part1.jsonl"
+  ],
+  "batches": [
+    {
+      "input_file": "/Users/Dimitris/Desktop/Dwarfs_Zooniverse/experiments/survey_sample_v1_gpt5mini/survey_sample_v1_gpt5mini__tasks.part1.jsonl",
+      "input_file_id": "file-NbFYmyjGiXtzXdxroozJCp",
+      "batch_id": "batch_69bc0c199d3c8190bd48b916ceacb687"
+    },
+    {
+      "input_file": "/Users/Dimitris/Desktop/Dwarfs_Zooniverse/experiments/survey_sample_v1_gpt5mini/survey_sample_v1_gpt5mini__retry1.jsonl",
+      "input_file_id": "file-ERw1ReBoxiZrTRqRb9VDx1",
+      "batch_id": "batch_69bc519cb02c8190a38c4cda18df5379"
+    }
+  ]
+}

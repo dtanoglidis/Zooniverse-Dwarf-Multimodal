@@ -1,4 +1,8 @@
-from pathlib import PathBASE_DIR = Path(__file__).resolve().parent
+from pathlib import Path
+
+# Add your openai key here
+
+BASE_DIR = Path(__file__).resolve().parent
 
 DATA_DIR = BASE_DIR / "JSONL_Files" / "sample_records"
 EXPERIMENTS_DIR = BASE_DIR / "experiments"
